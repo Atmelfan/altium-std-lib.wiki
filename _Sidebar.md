@@ -2,8 +2,10 @@
 
 # Instructions
 
-[instruction1](blabla)
+[Requesting a part](bla bla)
 
-[instruction2](blabla)
+[Adding a part](blabla)
+
+[Adding a part](blabla)
 
 
