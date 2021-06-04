@@ -1,11 +1,8 @@
 # [Overview](blabla)
 
 # Instructions
+[Adding a part](Adding-a-part)
 
-[Requesting a part](bla bla)
 
-[Adding a part](blabla)
-
-[Adding a part](blabla)
 
 
